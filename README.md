@@ -6,7 +6,7 @@ This repository contains documentation and code used for the analyses and figure
 
 **Please refer to the manuscript for study design, data collection, and interpretation of the findings.** 
 
-**Source data** for these scripts are provided through the **[publication](https://doi.org/10.1038/s41564-026-02542-w)**. Data related to these analyses can also be found on **[Zenodo](https://doi.org/10.5281/zenodo.19476382)**. 
+**Datasets** for these scripts are provided through the **[publication](https://doi.org/10.1038/s41564-026-02542-w)**. Data related to these analyses can also be found on **[Zenodo](https://doi.org/10.5281/zenodo.19476382)**. 
 
 ## Organization
 ```
